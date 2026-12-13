@@ -1,0 +1,71 @@
+:root {
+  /* ---- TwinNet 2026 palette ---- */
+  --deep-black: #080b10;
+  --midnight: #111923;
+  --steel: #222f3d;
+  --mint: #65e0d0;
+  --warm: #d5a76c;
+  --text: #f4f6f9;
+  --text-secondary: #a5afbd;
+
+  /* ---- semantic ---- */
+  --bg: var(--deep-black);
+  --bg-raise: var(--midnight);
+  --surface: var(--steel);
+  --line: rgba(244, 246, 249, 0.1);
+  --line-strong: rgba(244, 246, 249, 0.22);
+  --text-dim: rgba(244, 246, 249, 0.72);
+  --mint-08: rgba(101, 224, 208, 0.08);
+  --mint-16: rgba(101, 224, 208, 0.16);
+  --warm-08: rgba(213, 167, 108, 0.08);
+  --steel-08: rgba(34, 47, 61, 0.55);
+
+  /* legacy aliases used by existing components */
+  --obsidian: var(--deep-black);
+  --graphite: var(--midnight);
+  --teal: var(--mint);
+  --blue: #7eb0c8;
+  --amber: var(--warm);
+  --muted: var(--text-secondary);
+  --teal-08: var(--mint-08);
+  --teal-16: var(--mint-16);
+  --blue-08: rgba(126, 176, 200, 0.08);
+  --amber-08: var(--warm-08);
+
+  /* ---- type: Estedad only ---- */
+  --font-fa: 'Estedad', sans-serif;
+  --font-mono: 'SFMono-Regular', 'JetBrains Mono', ui-monospace, 'Menlo', monospace;
+
+  /* Fixed sizes for 1920×1080 stage — stage transform handles viewport scaling */
+  --fs-display: 84px;
+  --fs-h1: 64px;
+  --fs-h2: 42px;
+  --fs-body: 28px;
+  --fs-support: 23px;
+  --fs-caption: 19px;
+  --fs-ref: 17px;
+  --fs-ui: 17px;
+
+  /* legacy aliases mapped upward */
+  --fs-small: var(--fs-support);
+  --fs-anno: var(--fs-caption);
+  --fs-meta: var(--fs-ui);
+
+  /* ---- stage 16:9 @ 1920×1080 ---- */
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+  --pad-x: 96px;
+  --pad-y: 52px;
+
+  /* Reserved bottom band: citations + chrome must never overlap content */
+  --chrome-h: 64px;
+  --foot-h: 52px;
+  --safe-bottom: calc(var(--chrome-h) + var(--foot-h) + 16px); /* ≈ 132px */
+
+  /* ---- motion ---- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 460ms;
+
+  /* ---- nav ---- */
+  --nav-size: 48px;
+}
